@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:33306/demo?useSSL=false&serverTimezone=UTC
+    username: smishing
+    password: al5haSMISHING
+    hikari:
+      minimum-idle: 10
+      maximum-pool-size: 100
+      idle-timeout: 30000
+      max-lifetime: 580000
+  sql:
+    init:
+      mode: always
